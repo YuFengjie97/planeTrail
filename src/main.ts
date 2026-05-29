@@ -2,8 +2,10 @@ import './style.css'
 import { initScene, scene, camera } from './world/scene'
 import * as THREE from 'three'
 import {setEnv} from './world/envMap'
-import GlowCrystal from './world/glowCrystal'
 import { setLight } from './world/light'
+import PlaneTrail from './world/planeTrail'
+import PlaneTrails from './world/planeTrails'
+import PlaneTrail2 from './world/planeTrail2'
 
 
 
@@ -17,5 +19,6 @@ import { setLight } from './world/light'
   setLight()
   setEnv()
 
-  GlowCrystal()
+  PlaneTrail2()
+  // PlaneTrails()
 })()
